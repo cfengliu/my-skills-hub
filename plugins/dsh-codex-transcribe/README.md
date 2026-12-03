@@ -4,7 +4,7 @@
 
 ## 安裝與使用
 
-前置條件：Node.js 24、DSH `0.2.2-rc.1`，以及已執行 `codex login` 的 ChatGPT 帳號。從 repo 根目錄執行：
+前置條件：Node.js 24、DSH，以及已執行 `codex login` 的 ChatGPT 帳號。從 repo 根目錄執行：
 
 ```sh
 cd plugins/dsh-codex-transcribe

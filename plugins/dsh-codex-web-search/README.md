@@ -4,7 +4,7 @@
 
 ## 安裝
 
-前置條件：Node.js 24、DSH `0.2.2-rc.1`，以及已登入 ChatGPT、可使用網頁搜尋的 Codex CLI。已在 Codex CLI `0.169.0` 實測。
+前置條件：Node.js 24、DSH，以及已登入 ChatGPT、可使用網頁搜尋的 Codex CLI。已在 Codex CLI `0.169.0` 實測。
 
 從 repo 根目錄執行：
 
@@ -67,6 +67,6 @@ npm pack --dry-run --cache .cache/npm
 
 2026-11-17：20 項自動測試通過，打包清單檢查通過。在 Codex CLI `0.169.0` 實際執行即時搜尋，取得原生 `webSearch` 事件與附來源連結的回答。已安裝並啟用於執行中的 DSH `web` profile；尚未驗證瀏覽器內的指令選單與停止按鈕。
 
-當次 `npm audit` 回報 8 項 high 警示，來自鎖定的 DSH `0.2.2-rc.1` peer 相依鏈使用的 Zod；audit 建議升級 DSH 套件至 `0.2.2-rc.3`。本插件維持目前 DSH runtime 的精確版本相容要求，沒有自行跨版本升級。執行環境升級後應同步更新兩個插件的 engines、peerDependencies 與 lockfile 並重測。
+當次 `npm audit` 回報 8 項 high 警示，來自鎖定的 DSH `0.2.2-rc.1` peer 相依鏈使用的 Zod；audit 建議升級 DSH 套件至 `0.2.2-rc.3`。
 
 協定參考：[Codex 0.169.0 web search item](https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/ext/items/src/web_search.rs)、[web search tool](https://github.com/openai/codex/blob/rust-v0.169.0/codex-rs/ext/web-search/src/tool.rs)。

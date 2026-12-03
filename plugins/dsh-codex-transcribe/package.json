@@ -24,12 +24,11 @@
     "test": "node --test test/*.test.mjs"
   },
   "engines": {
-    "node": ">=24",
-    "dsh": "0.2.2-rc.1"
+    "node": ">=24"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": "0.2.2-rc.1",
-    "@deepseek-ai/dsh-llm": "0.2.2-rc.1",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/dsh-llm": "*",
     "@deepseek-ai/schemastery": "3.19.0"
   },
   "dsh": {

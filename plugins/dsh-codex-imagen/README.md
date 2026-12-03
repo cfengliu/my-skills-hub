@@ -4,7 +4,7 @@
 
 ## 安裝
 
-前置條件：Node.js 24、DSH `0.2.2-rc.1`，以及已登入 ChatGPT 的 Codex CLI。原生生圖已在 Codex CLI `0.169.0` 實測；帳號與目前 provider 必須支援 image generation。
+前置條件：Node.js 24、DSH，以及已登入 ChatGPT 的 Codex CLI。原生生圖已在 Codex CLI `0.169.0` 實測；帳號與目前 provider 必須支援 image generation。
 
 從 repo 根目錄執行：
 
